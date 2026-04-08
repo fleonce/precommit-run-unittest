@@ -1,7 +1,7 @@
-- id: python-unittest
-  name: python-unittest
-  description: Runs unittest discover to run Python based unit tests
-  entry: python3 -m unittest tests
+- id: python-run-unittest
+  name: python-run-unittest
+  description: Runs a script named run_tests.py in the tests directory to launch all (unit-)tests
+  entry: python3 tests/run_tests.py
   pass_filenames: false
   types: [python]
   language: system
