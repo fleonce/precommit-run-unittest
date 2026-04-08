@@ -10,3 +10,11 @@ In particular, this hook runs the following command when the hook is called:
 ```shell
 python3 tests/run_tests.py
 ```
+
+To install this hook into your repository, add the following lines of text to your `.pre-commit-config.yaml`:
+```yaml
+-   repo: https://github.com/fleonce/precommit-run-unittest.git
+    rev: 1.0.0
+    hooks:
+    -   id: python-run-unittest
+```
